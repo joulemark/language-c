@@ -8,3 +8,5 @@ configurations:
 tasks:
   n-body:
     - { form: common, path: tasks/n-body/common, recipe: gcc, toolchains: [gcc-14], configurations: [release] }
+  binary-trees:
+    - { form: common, path: tasks/binary-trees/common, recipe: gcc, toolchains: [gcc-14], configurations: [release] }

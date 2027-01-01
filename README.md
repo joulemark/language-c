@@ -8,6 +8,7 @@ C implementations of the Joulemark benchmarks.
 ## Contains
 
 - [`tasks/n-body`](tasks/n-body/common), one source for all toolchains
+- [`tasks/binary-trees`](tasks/binary-trees/common), one source for all toolchains
 - [`joulemark.yaml`](joulemark.yaml): toolchains, configurations, and tasks
 - [`justfile`](justfile): how to build; [`shared.just`](shared.just) comes from [`.github` templates](https://github.com/joulemark/.github/tree/main/templates)
 
@@ -26,7 +27,7 @@ C implementations of the Joulemark benchmarks.
 
 ## Status
 
-`n-body` is implemented. Container images and the other tasks are missing.
+`n-body` and `binary-trees` are implemented. Container images and the other tasks are missing.
 
 ## License
 
