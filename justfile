@@ -2,7 +2,8 @@ import 'shared.just'
 
 # _build-<recipe> toolchain path configuration out
 _build-gcc toolchain path configuration out:
-    make -C "$2" CC="$1" CONFIG="$3" OUT="$4"
+    test "$3" = release || { echo "unknown configuration: $3" >&2; exit 1; }
+    "$1" -std=c17 -O2 -Wall -Wextra -Werror -o "$4/app" "$2"/*.c -lm
     python3 -I scripts/jm.py runjson "$4" "$4/app"
 
 lint: lint-shared
