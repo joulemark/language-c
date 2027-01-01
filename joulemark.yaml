@@ -7,4 +7,4 @@ configurations:
   release: { mode: native, flags: release, cores: single }
 tasks:
   n-body:
-    - { form: common, path: n-body/common, recipe: gcc, toolchains: [gcc-14], configurations: [release] }
+    - { form: common, path: tasks/n-body/common, recipe: gcc, toolchains: [gcc-14], configurations: [release] }
