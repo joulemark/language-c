@@ -1,0 +1,10 @@
+language: c
+samples:
+  commit: 4b87815352ec62815f2e2f604bf12c07281c5302
+toolchains:
+  gcc-14: { install: system, command: gcc-14, major: 14 }
+configurations:
+  release: { mode: native, flags: release, cores: single }
+tasks:
+  n-body:
+    - { form: common, path: n-body/common, recipe: gcc, toolchains: [gcc-14], configurations: [release] }
