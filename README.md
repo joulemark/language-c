@@ -10,6 +10,7 @@ C implementations of the Joulemark benchmarks.
 - [`tasks/n-body`](tasks/n-body/common), one source for all toolchains
 - [`tasks/binary-trees`](tasks/binary-trees/common), one source for all toolchains
 - [`joulemark.yaml`](joulemark.yaml): toolchains, configurations, and tasks
+- [Contributing guide](CONTRIBUTING.md)
 - [`justfile`](justfile): how to build; [`shared.just`](shared.just) comes from [`.github` templates](https://github.com/joulemark/.github/tree/main/templates)
 
 ## Does not contain
